@@ -7,7 +7,7 @@
   <meta name="description" content="SWAAT Empresas: cocinas, closets, puertas y muebles para proyectos de apartamentos completos. Cotiza por tipo de apartamento, con producción e instalación por etapas en República Dominicana.">
   <link rel="canonical" href="https://estudiocreativoswaat.lat/empresas.html">
   <meta name="theme-color" content="#0648D8">
-  <meta property="og:type" content="website"><meta property="og:locale" content="es_DO"><meta property="og:site_name" content="SWAAT Estudio Creativo">
+  <meta property="og:type" content="website"><meta property="og:locale" content="es_DO"><meta property="og:site_name" content="Estudio Creativo SWAAT">
   <meta property="og:title" content="Amueblado de proyectos para constructoras | SWAAT">
   <meta property="og:description" content="Cocinas, closets, puertas y muebles para todo tu proyecto de apartamentos. Cotiza por tipo de unidad.">
   <meta property="og:url" content="https://estudiocreativoswaat.lat/empresas.html">
@@ -20,7 +20,7 @@
 <body class="biz">
   <header class="header">
     <nav class="wrap nav">
-      <a class="brand" href="index.html"><img src="swaat-logo.png" alt="SWAAT Estudio Creativo"></a>
+      <a class="brand" href="index.html"><img src="swaat-logo.png" alt="Estudio Creativo SWAAT"></a>
       <div class="navlinks"><a href="catalogo.html">Catálogo</a><a href="trabajos.html">Trabajos</a><a href="cocinas.html">Cocinas modulares</a><a href="empresas.html" aria-current="page">Empresas</a><a class="btn btn-primary" href="#cotizador">Cotizar proyecto</a><button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false">Menú</button></div>
     </nav>
     <nav class="wrap mobile-nav"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="cocinas.html">Cocinas modulares</a><a href="#paquetes">Paquetes</a><a href="#cotizador">Cotizar proyecto</a></nav>
@@ -108,7 +108,7 @@
               <legend><b>1</b> Tu proyecto</legend>
               <div class="q-grid">
                 <label class="q-field"><span>Nombre del proyecto *</span><input name="proyecto" required placeholder="Ej.: Residencial Las Palmas"></label>
-                <label class="q-field"><span>Ubicación (sector y ciudad) *</span><input name="ubicacion" required placeholder="Ej.: Piantini, Distrito Nacional"></label>
+                <label class="q-field"><span>Ubicación (sector y ciudad) *</span><input name="ubicacion" required placeholder="Ej.: Buena Vista Norte, La Romana"></label>
                 <label class="q-field"><span>Etapa de la obra</span><select name="etapa"><option>En planos</option><option>En construcción</option><option>Terminación</option><option>Terminado</option></select></label>
                 <label class="q-field"><span>Fecha estimada de entrega</span><input name="fecha" type="month"></label>
                 <label class="q-field"><span>Torres o edificios</span><input name="torres" type="number" min="1" value="1" inputmode="numeric"></label>
@@ -228,11 +228,11 @@
     </section>
   </main>
 
-  <footer class="footer"><div class="wrap"><div class="footer-grid"><div><img class="footer-brand" src="swaat-logo.png" alt="SWAAT Estudio Creativo"><p>Diseño, fabricación e instalación a medida.</p></div><div><h3>Explora</h3><nav class="footer-links"><a href="catalogo.html">Catálogo de muebles</a><a href="trabajos.html">Nuestros trabajos</a><a href="empresas.html">Empresas y constructoras</a><a href="cocinas.html">Cocinas</a><a href="productos.html?categoria=puertas">Puertas</a><a href="productos.html?categoria=armarios">Armarios</a></nav></div><div><h3>Contacto</h3><p>Santo Domingo, República Dominicana<br><a data-wa="Hola SWAAT, tenemos un proyecto de apartamentos." href="https://wa.me/18097864296">WhatsApp 809-786-4296</a><br>Pago por transferencia</p></div></div><div class="legal"><span>© 2026 SWAAT Estudio Creativo</span><span>Fotos de trabajos reales de SWAAT · imágenes de paquetes ilustrativas</span></div></div></footer>
+  <footer class="footer"><div class="wrap"><div class="footer-grid"><div><img class="footer-brand" src="swaat-logo.png" alt="Estudio Creativo SWAAT"><p>Diseño, fabricación e instalación a medida.</p></div><div><h3>Explora</h3><nav class="footer-links"><a href="catalogo.html">Catálogo de muebles</a><a href="trabajos.html">Nuestros trabajos</a><a href="empresas.html">Empresas y constructoras</a><a href="cocinas.html">Cocinas</a><a href="productos.html?categoria=puertas">Puertas</a><a href="productos.html?categoria=armarios">Armarios</a></nav></div><div><h3>Contacto</h3><p>La Romana, República Dominicana<br><a data-wa="Hola SWAAT, tenemos un proyecto de apartamentos." href="https://wa.me/18097864296">WhatsApp 809-786-4296</a><br>Pago por transferencia</p></div></div><div class="legal"><span>© 2026 Estudio Creativo SWAAT</span><span>Fotos de trabajos reales de SWAAT · imágenes de paquetes ilustrativas</span></div></div></footer>
 
-  <script src="config.js?v=1"></script>
+  <script src="config.js?v=2"></script>
   <script src="site.js?v=11"></script>
-  <script src="catalogo-data.js?v=5"></script>
+  <script src="catalogo-data.js?v=6"></script>
   <script src="trabajos.js?v=1"></script>
   <script>
     (() => {
@@ -256,7 +256,7 @@
       $('#sel-mesa').innerHTML = listCat('mesas').map(p => opt(p.id, `${p.nombre} — ${fmt(p.precio)}`)).join('');
       // Valores iniciales razonables
       const pick = (sel, id) => { const o = [...$(sel).options].find(x => x.value === id); if (o) $(sel).value = id; };
-      pick('#sel-principal', 'juego-roble-real'); pick('#sel-sec-cama', 'cama-neiden'); pick('#sel-sec-mesita', 'mesita-kronoren'); pick('#sel-gavetero', 'gavetero-hauga'); pick('#sel-mesa', 'mesa-pinntorp');
+      pick('#sel-principal', 'juego-roble-real'); pick('#sel-sec-cama', 'cama-pinar-full'); pick('#sel-sec-mesita', 'mesita-brisa'); pick('#sel-gavetero', 'gavetero-arena-4'); pick('#sel-mesa', 'mesa-campo-4');
 
       // ── Tipos de apartamento ──
       const PRESET = [['Estudio', 0, 1], ['1 habitación', 1, 1], ['2 habitaciones', 2, 2], ['3 habitaciones', 3, 2], ['Penthouse', 3, 3]];

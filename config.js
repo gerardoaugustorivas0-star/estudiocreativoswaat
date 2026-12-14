@@ -9,7 +9,7 @@ window.SWAAT_CONFIG = {
   whatsapp: '18097864296',              // con el 1 delante
   telefonoVisible: '809-786-4296',
   correo: '',                            // ej.: 'ventas@swaat.com.do'
-  direccion: '',                         // ej.: 'Av. Charles de Gaulle #12, Santo Domingo Este'
+  direccion: '',                         // ej.: 'Av. Charles de Gaulle #12, La Romana'
   googleMaps: '',                        // enlace "Compartir" de Google Maps del taller
   horario: '',                           // ej.: 'Lunes a viernes 8:00 a 6:00 · Sábados 8:00 a 1:00'
 
@@ -22,7 +22,7 @@ window.SWAAT_CONFIG = {
   garantia: '',                          // ej.: '1 año en herrajes y estructura'
 
   // ── Muebles del catálogo con ENTREGA INMEDIATA (ids de catalogo-data.js) ──
-  //    ej.: ['cama-tarva', 'mesita-tarva', 'mesa-lisabo']
+  //    ej.: ['cama-ceiba-queen', 'mesita-ceiba', 'mesa-fresno-6']
   enStock: [],
 
   // ── Precios base para estimar cocinas y proyectos de empresas (RD$) ──

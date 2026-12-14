@@ -9,7 +9,7 @@
 
   const COLORES = ['Como se ve en la imagen', 'Blanco', 'Negro', 'Gris', 'Roble claro', 'Nogal / madera oscura', 'Pino natural', 'Otro color'];
   const PLAZOS = ['Lo antes posible', 'En 1 a 2 semanas', 'En un mes', 'Más adelante', 'Solo estoy cotizando'];
-  const CIUDADES = ['Distrito Nacional', 'Santo Domingo Este', 'Santo Domingo Norte', 'Santo Domingo Oeste', 'Santiago', 'San Cristóbal', 'La Romana', 'Punta Cana / Bávaro', 'Otra'];
+  const CIUDADES = ['La Romana', 'San Pedro de Macorís', 'Higüey', 'Punta Cana / Bávaro', 'Bayahíbe / Dominicus', 'Distrito Nacional', 'Santo Domingo Este', 'Santo Domingo Norte', 'Santo Domingo Oeste', 'Santiago', 'San Cristóbal', 'Otra'];
   const PRESUPUESTOS = ['Prefiero no decirlo', 'Hasta RD$25,000', 'RD$25,000 a 50,000', 'RD$50,000 a 100,000', 'RD$100,000 a 250,000', 'Más de RD$250,000'];
   const ELECTRO = ['Estufa', 'Horno empotrado', 'Microondas', 'Nevera', 'Fregadero', 'Campana', 'Lavaplatos'];
 
