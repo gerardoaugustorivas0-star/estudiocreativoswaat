@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://estudiocreativoswaat.lat/sitemap.xml
